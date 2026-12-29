@@ -103,7 +103,7 @@ dependencies = [
 [[package]]
 name = "anyrun-interface"
 version = "25.12.0"
-source = "git+https://github.com/anyrun-org/anyrun-interface#95b4a670bd527b9b8f603a93d682ed61d7df452d"
+source = "git+https://github.com/pjones/anyrun-interface/?branch=pjones%2Factions#550f990c542398a5e94b73d307b2531f915c9cbc"
 dependencies = [
  "abi_stable",
  "serde",
