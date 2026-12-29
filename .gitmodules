@@ -1,0 +1,3 @@
+[submodule "anyrun-interface"]
+	path = anyrun-interface
+	url = https://github.com/pjones/anyrun-interface
